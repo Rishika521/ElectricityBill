@@ -1,0 +1,80 @@
+html,body{
+    margin: 0;
+    height: 100%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 10pt;
+    background: rgb(230, 240, 245);
+}
+:focus{
+    outline:none;
+}
+section{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+section .panel{
+    width: 400px;
+    height: 450px;
+    padding: 20px;
+    background: white;
+    box-shadow: 0px 10px 20px grey;
+    border-radius: 10px;
+    display:flex;
+    flex-direction: column;
+}
+section .panel h2{
+    text-align: center;
+}
+section .panel h3{
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+}
+section .panel table{
+    border-collapse: collapse;
+}
+section .panel table thead{
+    background: dodgerblue;
+    color: white;
+    
+}
+section .panel table thead tr{
+    height: 30px;
+}
+section .panel table tr th{
+    border: 1px solid rgb(188, 186, 186);
+}
+section .panel table td {
+    text-align: center;
+    height: 30px;
+    border: 1px solid rgb(178, 177, 177);
+}
+section .panel legend{
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+section .panel input{
+    height: 30px;
+    border: 1px solid rgb(186, 183, 183);
+    border-radius: 4px;
+}
+section .panel button{
+    margin-top: 20px;
+    border: none;
+    background: dodgerblue;
+    color:white;
+    border-radius: 4px;
+    height: 30px
+}
+section .panel button:hover{
+    cursor: pointer;
+    background: rgb(3, 127, 250)
+}
+section .panel label{
+    margin-top: 30px;
+    font-size: 12pt;
+    font-weight: bold;
+    color: green;
+    text-align: center;
+}
